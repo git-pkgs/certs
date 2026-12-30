@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/git-pkgs/archives v0.13.0
-	github.com/git-pkgs/magic v0.6.0
+	github.com/git-pkgs/magic v0.7.0
 )
 
 require (
